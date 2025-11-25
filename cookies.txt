@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+bird.marketing	TRUE	/	FALSE	1999999999	quform_session_926ca9cbd36c64d5feb58ad90c7257e1	nteimrGTljx9oTuyhoWM0CSJ1PDYRImUzN42whw9
+bird.marketing	TRUE	/	FALSE	1999999999	samesite	None
+
